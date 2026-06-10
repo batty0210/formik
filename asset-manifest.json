@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/formik/static/css/main.f855e6bc.css",
+    "main.js": "/formik/static/js/main.05e3d399.js",
+    "static/js/453.fef06637.chunk.js": "/formik/static/js/453.fef06637.chunk.js",
+    "index.html": "/formik/index.html",
+    "main.f855e6bc.css.map": "/formik/static/css/main.f855e6bc.css.map",
+    "main.05e3d399.js.map": "/formik/static/js/main.05e3d399.js.map",
+    "453.fef06637.chunk.js.map": "/formik/static/js/453.fef06637.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.05e3d399.js"
+  ]
+}
